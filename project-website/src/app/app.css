@@ -1,0 +1,8 @@
+:host {
+    color: var(--color-accent);
+    background-color: var(--color-background);
+}
+
+.small-note {
+    color: white;
+}
