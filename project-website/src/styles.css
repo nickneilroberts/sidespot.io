@@ -1,5 +1,6 @@
 /* You can add global styles to this file, and also import other style files */
 :root {
+  --color-double-focused-background: #2548a8;
   --color-focused-background: #1e3a8a;
   --color-background: #002065;
   --color-text: #ffffff;

@@ -1,11 +1,31 @@
-.convo {
+.layer {
+  display: flex;
+  flex-direction: row;
+  gap: 0 5%;
+  padding: 2.5% 2.5%;
+}
+
+.layer>* {
+  flex: 1 1 0;
+}
+
+.center {
+  text-align: center;
+}
+
+.section {
   width: 100%;
+  box-sizing: border-box;
   display: flex;
   flex-direction: column;
   gap: 0.75rem;
   list-style-type: none;
-  list-style-position: left;
-  padding: 0;
+  padding: 0 0.75rem;
+  background-color: var(--color-double-focused-background);
+  margin: 0;
+}
+
+.convo {
   font-size: 1.8rem;
 }
 
@@ -14,13 +34,48 @@
 }
 
 .convo .right {
-  align-self: flex-end;
+  align-self: flex-start;
+  text-align: left;
+  padding-left: 4rem;
 }
 
 .ss-response {
-    font-size: 2rem;
+  font-size: 2rem;
+  color: var(--color-text);
 }
 
 .ss-question {
-    color: var(--color-text)
+  color: var(--color-accent);
+  font-weight: bold;
+}
+
+h3 {
+  margin: 0;
+}
+
+.height-fill {
+  height: 100%;
+}
+
+.flex-column {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.text {
+  font-size: 1.5rem;
+  color: white;
+}
+
+.title-small {
+  font-weight: bold;
+  font-size: 2rem;
+  margin-top: 0;
+}
+
+.title-smaller {
+  font-weight: bold;
+  font-size: 2rem;
+  margin-top: 0;
 }
