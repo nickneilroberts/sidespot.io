@@ -10,6 +10,8 @@
 
 .tab + .sep-tab {
   border-left: 1px solid #ccc;
+  margin-right: 10px;
+  margin-left: 10px;
 }
 
 .tab:hover {

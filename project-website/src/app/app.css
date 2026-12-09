@@ -6,3 +6,9 @@
 .small-note {
     color: white;
 }
+
+.topic-background {
+    background-color: var(--color-focused-background);
+    width: 50%;
+    padding: 1rem;
+}

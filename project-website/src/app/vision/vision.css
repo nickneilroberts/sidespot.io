@@ -1,0 +1,26 @@
+.convo {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  list-style-type: none;
+  list-style-position: left;
+  padding: 0;
+  font-size: 1.8rem;
+}
+
+.convo .left {
+  align-self: flex-start;
+}
+
+.convo .right {
+  align-self: flex-end;
+}
+
+.ss-response {
+    font-size: 2rem;
+}
+
+.ss-question {
+    color: var(--color-text)
+}
