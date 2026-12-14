@@ -9,6 +9,5 @@
 
 .topic-background {
     background-color: var(--color-focused-background);
-    width: 50%;
-    padding: 1rem;
+    width: 100%;
 }

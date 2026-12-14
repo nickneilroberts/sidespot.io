@@ -1,1 +1,267 @@
-<p>report works!</p>
+<div class="layer">
+    <div class="section small-section-gap">
+        <h3 class="center title-smaller">Project Proposal</h3>
+
+        <h4>Vision Statement:</h4>
+        <p class="text">
+            We’re here to help owners of underutilized parking monetize their spaces by creating visibility to
+            drivers. When crowded events lead to parking congestion, there is an opportunity for small lots
+            and driveway owners around the corner to be part of the solution.
+        </p>
+
+        <h4>Background:</h4>
+        <p class="text">
+            There hasn’t been prior student work to this project. SideSpot took inspiration from the
+            HeyNeighbor senior project for its use of helping connect people to resources. There are many
+            competitors when it comes to connecting people with privately owned parking with varying
+            levels of overlap. On one end of the spectrum there are platforms such as Spot Hero and Air
+            Garage that are tailored to the more traditional parking lot with many spaces and are built for
+            that purpose year round. Somewhere on the opposite end there are platforms like Park N’ Party
+            and Perch that focus on providing parking for a specific type of event such as college football by
+            utilizing lawn spaces and driveways. In the middle of this range we have platforms like Prkd that
+            connect event goers to reserve spaces from garage and driveway owners for many kinds of
+            events.
+        </p>
+
+        <h4>What I Have Visibly Accomplished:</h4>
+        <p class="text">
+            SideSpot’s Angular frontend has been connected to its database hosted in Supabase and is
+            able to use its client to query information about parking spaces such as address, location, with
+            room to expand for pricing and availability. The map UI element has been successful through
+            using Leaflet (an opensourced Javascript library), and has been successfully populated with
+            information from the database, partially completing this critical component for the frontend.
+        </p>
+
+        <h4>Normative and Ethical Considerations:</h4>
+        <ul class="text">
+            <li>
+                <strong>Cultural Appropriateness</strong>
+                <ul>
+                    <li>
+                        It’s important that I develop my project in a way that is aware of the environment
+                        it might be used in. If I were to fail to design my project to be culturally
+                        appropriate, it could negatively impact individuals near the people who use my
+                        services. One way to help prevent this would be to ask space owners during the
+                        space listing process what effects listing their space might have on the people
+                        around them. From there they could be directed to a place to give custom
+                        instructions for people using their space to know how to be considerate of their
+                        neighbors. The implementation for this norm is ahead of the current project
+                        status.
+                    </li>
+                </ul>
+            </li>
+            <li>
+                <strong>Transparency</strong>
+                <ul>
+                    <li>
+                        If my project lacks transparency in its design, that can be deceitful towards
+                        people trying to decide if they should use it. One way to be transparent would be
+                        to allow space owners to quickly see their past usage of the service so they can
+                        decide if it’s worth further use. Another way to be transparent would be to share
+                        how we use their information and in what kind of system it’s stored so they can
+                        know the risk for the information they share with us. This norm will be
+                        implemented next semester.
+                    </li>
+                </ul>
+            </li>
+            <li>
+                <strong>Social</strong>
+                <ul>
+                    <li>
+                        If I fail to keep my project from creating unpleasant interactions between
+                        individuals people would be less likely to talk about it or get to the benefits of it.
+                        One way to help protect good relationships between people might be to allow
+                        space owners to communicate individual needs about their space through
+                        custom instructions. For example, a note to someone parking in the driveway
+                        saying that the space owner really cares about their grass could prevent negative
+                        feelings from growing between the two parties if their grass is treated with extra
+                        caution. The impact for this norm is dependent on an implemented listing
+                        process.
+                    </li>
+                </ul>
+            </li>
+            <li>
+                <strong>Stewardship</strong>
+                <ul>
+                    <li>
+                        SideSpot is all about making more use out of the assets that people currently
+                        have, so it's hard to see how this project could be made without keeping
+                        stewardship in mind. One concern might be that people who might have made
+                        use of public transportation fail to consider it when looking at a spot right near
+                        their destination. A way to combat this could be to have public transportation
+                        options visible when they are in the process of making a booking. In some
+                        situations this might save some extra pollution from extra unneeded drive time
+                        when the public transport is already making a similar trip. Handling this norm
+                        may require a change in approach, as web scraping for public transportation
+                        options might be a stretch goal (or, if scoped to a specific area, alternative
+                        transportation options may be included manually).
+                    </li>
+                </ul>
+            </li>
+            <li>
+                <strong>Delightful Harmony</strong>
+                <ul>
+                    <li>
+                        If my project isn’t presented in a way that is clear in function and pleasing to
+                        someone using it, it might go under utilized or create more headaches than it’s
+                        worth. This could happen for a lot owner who is trying to figure out how to put
+                        down a list of block out dates, but can’t find where to do so. The use of icons and
+                        styling will be a helpful guard against these issues, but a help page might help to
+                        close the gap where these icons fall short. This norm is in progress, as
+                        navigation between pages is being redefined to be clearer for mobile use.
+                    </li>
+                </ul>
+            </li>
+            <li>
+                <strong>Justice</strong>
+                <ul>
+                    <li>
+                        If my project doesn’t consider justice, then people using the project may be
+                        affected unfairly and unequally. For example, if there are disputes between a
+                        space owner and someone using the space it would be advantageous for me to
+                        always assume that the space owner is correct and to be trusted. However this
+                        might lead to space owners advertising an inaccessible parking spot and unfairly
+                        collecting payments from those looking to use the space. To combat this I should
+                        allow both space owners and users to accessibly comment or bring to light
+                        parking conditions or interactions between parties. Handling this norm may need
+                        to be reconsidered, as commenting on spot conditions might be better defined as
+                        a stretch goal.
+                    </li>
+                </ul>
+            </li>
+            <li>
+                <strong>Caring</strong>
+                <ul>
+                    <li>
+                        If SideSpot isn’t made with the intention of helping people to flourish, then it
+                        might be susceptible to influence users to use the service with disregard to their
+                        safety. The clearest example would be someone actively trying to find a parking
+                        space while driving. One way to combat this could be to have a large easy to
+                        read reminder when accessing the site to not use it while on the road. The
+                        implementation for this goal is not yet in progress, but it won’t be very difficult, as
+                        the safety reminder can be a timed splash screen for any visit to the SideSpot
+                        website, and visibly kept as a reminder in a banner at the top of each page.
+                    </li>
+                </ul>
+            </li>
+            <li>
+                <strong>Trust</strong>
+                <ul>
+                    <li>
+                        If SideSpot isn’t created with trust as a value, then users might be subject to
+                        unnecessary anxiety when using the service. One way to combat this might be to
+                        let users do tests with the spaces they list, or allow for quick revision in case they
+                        worry about editing the details for their space. The response for this norm may
+                        also need to be redefined, as testing might become a stretch goal.
+                    </li>
+                </ul>
+            </li>
+        </ul>
+
+        <h4>Success Criteria:</h4>
+        <ul class="text">
+            <li>
+                <strong>Goal 1</strong>
+                <ul>
+                    <li>
+                        Minimum: In a test setting, a “space owner” is able to list a parking space with a
+                        few pictures within 3 minutes without any former interaction with the service.
+                    </li>
+                    <li>
+                        Stretch: In a test setting, a “space owner” is able to list a parking space and
+                        validate their ownership within 3 minutes without any former interaction with the
+                        service.
+                    </li>
+                </ul>
+            </li>
+            <li>
+                <strong>Goal 2</strong>
+                <ul>
+                    <li>
+                        Minimum: The service can show other spaces on a map centered around an
+                        address point, and in a test setting a user can identify how their prices compare
+                        to another price within 1 minute without having been exposed to the service
+                        before
+                    </li>
+                    <li>
+                        Stretch: The service can auto suggest a price and provide commentary on the
+                        consequences of going a certain amount above or below that price.
+                    </li>
+                </ul>
+            </li>
+            <li>
+                <strong>Goal 3</strong>
+                <ul>
+                    <li>
+                        Minimum: In a test setting, someone looking to use a place to park can find a
+                        spot on the map, create a booking, and go through the payment process in under
+                        3 minutes without any former interaction with the service.
+                    </li>
+                    <li>
+                        Stretch: In a test setting, someone looking to park can be given a suggested
+                        place to park in relation to a designated target destination they pick on the map
+                        or through writing an address, in addition to completing the process defined
+                        above in under 3 minutes
+                    </li>
+                </ul>
+            </li>
+            <li>
+                <strong>Goal 4</strong>
+                <ul>
+                    <li>
+                        Stretch: Listed spaces can be discoverable from outside of the service (through a
+                        normal google search or similar)
+                    </li>
+                </ul>
+            </li>
+            <li>
+                <strong>Goal 5</strong>
+                <ul>
+                    <li>
+                        Stretch: A spot owner can comment on the conditions of a spot and impact a
+                        “rating” system.
+                    </li>
+                </ul>
+            </li>
+            <li>
+                <strong>Goal 6</strong>
+                <ul>
+                    <li>
+                        Stretch: Owned spaces can be associated with local events
+                    </li>
+                </ul>
+            </li>
+            <li>
+                <strong>Goal 7</strong>
+                <ul>
+                    <li>
+                        Stretch: Local businesses between a parking space and an event can promote
+                        discounts through paid advertising based on specific space owners.
+                    </li>
+                </ul>
+            </li>
+        </ul>
+
+        <h4>Development Process:</h4>
+        <p class="text">
+            I have recognized that being a solo project comes with increased severity on self
+            accountability. At the beginning of this semester I had planned weekly meetings in Professor
+            Santos’ office on Mondays at 11:00am, and set aside 6 planned calendar hours each week to
+            ensure that I would be able to make adequate progress this Fall, and had marked time to catch
+            up on any missed work on Wednesday afternoons and Saturday mornings. All project hours
+            have been logged with descriptions of what I did in google sheets, inspired by tasks written on a
+            Trello KanBan board. For the first few weeks I was diligent in this until September 20th when a
+            friend of mine that I was supposed to see that coming Friday took his own life.
+        </p>
+        <p class="text">
+            My personal ambition had taken a hit from that point forward. I finished the initial week
+            strong and I had planned to take a week off to grieve, but I allowed myself to sit in a month of
+            decline across my academic, fitness, and sleep measures of well being through October. In
+            early November I tried to rapidly adjust course and did well for a week, but burnt out afterwards,
+            becoming physically sick to the point of rescheduling interviews for post graduate opportunities,
+            and facing further decline. However, I don’t want to let these hardships or my shortcomings to
+            become excuses, so I plan to make up the rest of my project hours for this semester at an
+            increased but achievable pace.
+        </p>
+    </div>
+</div>
